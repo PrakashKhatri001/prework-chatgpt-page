@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SocialHub</title>
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <h2>SocialHub</h2>
+
+    <div class="nav-icons">
+        <i class="fas fa-home" onclick="showPage('feed')"></i>
+        <i class="fas fa-newspaper" onclick="showPage('news')"></i>
+        <i class="fas fa-user-friends" onclick="showPage('friends')"></i>
+        <i class="fas fa-user-circle"></i>
+    </div>
+</header>
+
+<div class="container">
+
+    <!-- FEED -->
+    <main id="feed" class="page"></main>
+
+    <!-- NEWS -->
+    <main id="news" class="page hidden"></main>
+
+    <!-- FRIENDS -->
+    <main id="friends" class="page hidden">
+        <div class="empty">
+            <h2>You don’t have friends 😢</h2>
+            <p>Start connecting with people!</p>
+        </div>
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
